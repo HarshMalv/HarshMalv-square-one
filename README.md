@@ -1,7 +1,7 @@
 # Square One – Chess Elo Prediction
 
-**Name:** YOUR NAME
-**Roll number:** YOUR ROLL NUMBER
+**Name:** HARSH MALVIYA
+**Roll number:** 260102225
 
 ## Repository structure
 
